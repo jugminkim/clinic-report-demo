@@ -1,0 +1,18 @@
+{
+    "items":  [
+                  {
+                      "artist":  "MaxSem",
+                      "title":  "Ultrasonic humidifier.jpg",
+                      "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Ultrasonic_humidifier.jpg/960px-Ultrasonic_humidifier.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+                      "page":  "https://commons.wikimedia.org/wiki/File:Ultrasonic_humidifier.jpg",
+                      "license":  "Public domain"
+                  },
+                  {
+                      "artist":  "Unknown authorUnknown author",
+                      "title":  "McGraw Edison Model 59 1970 by Richard G Gersch.jpg",
+                      "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/McGraw_Edison_Model_59_1970_by_Richard_G_Gersch.jpg/960px-McGraw_Edison_Model_59_1970_by_Richard_G_Gersch.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+                      "page":  "https://commons.wikimedia.org/wiki/File:McGraw_Edison_Model_59_1970_by_Richard_G_Gersch.jpg",
+                      "license":  "CC BY-SA 4.0"
+                  }
+              ]
+}
